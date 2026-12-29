@@ -31,7 +31,7 @@ You need a Switch 2 emulator that supports mods and your own copy of the game. T
 
 ## Credits
 
-The Hide and Seek mode and its icons are based on [Super Mario Odyssey: Online](https://github.com/CraftyBoss/SuperMarioOdysseyOnline) by CraftyBoss and contributors. Thank you!
+The Hide and Seek mode and its icons are based on [Super Mario Odyssey: Online](https://github.com/CraftyBoss/SuperMarioOdysseyOnline) by CraftyBoss and contributors.
 
 ## Notes
 
