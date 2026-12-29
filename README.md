@@ -35,8 +35,6 @@ The Hide and Seek mode and its icons are based on [Super Mario Odyssey: Online](
 
 ## Notes
 
-The source code of the mod is not public at the moment.
-
 This repository contains no game files, keys, firmware or saves. Fan project, not affiliated with Nintendo.
 
 Copyright (c) 2026 paulus88. All rights reserved.
