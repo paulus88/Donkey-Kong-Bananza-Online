@@ -9,7 +9,7 @@ Unofficial multiplayer mod for **Donkey Kong Bananza 3.2.0**, for up to 8 player
 - Other players appear as real Donkey Kongs with their moves, outfits and name tags
 - Punches, torn-out chunks and explosions make the same holes for everyone
 - Shared bananas, Bananza transformations, fossils, checkpoints, completed layers, balloons and apple juice
-- Hide and Seek mode
+- Hide and Seek mode inspired by [Super Mario Odyssey: Online](https://github.com/CraftyBoss/SuperMarioOdysseyOnline).
 - Multiplayer menu on the title screen and in the pause menu
 
 Not shared yet: enemies, gold, bought bananas, switches and doors.
