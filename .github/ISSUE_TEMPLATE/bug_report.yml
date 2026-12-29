@@ -1,0 +1,15 @@
+name: Report a bug
+description: Something in Bananza Online does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened?, description: "What did you do, what did you expect, what happened instead?" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Mod version, placeholder: "1.0 (shown on the title screen)" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Emulator and system, placeholder: "Lichii on Windows 11" }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Log, description: "Drop mod-log.txt here. \"Report a bug.bat\" from the download creates it (Lichii on Windows). It contains your player name from the game. Please do not attach game files, keys or saves." }
