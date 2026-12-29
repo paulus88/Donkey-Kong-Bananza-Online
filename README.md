@@ -29,6 +29,12 @@ You need a Switch 2 emulator that supports mods and your own copy of the game. T
 | Same network | the address the server shows |
 | Over the internet | the host's public IPv4 address, with UDP port 26950 open in the host's router |
 
+## Credits
+
+The Hide and Seek mode and its icons are based on [Super Mario Odyssey: Online](https://github.com/CraftyBoss/SuperMarioOdysseyOnline) by CraftyBoss and contributors. Thank you!
+
+## Notes
+
 The source code of the mod is not public at the moment.
 
 This repository contains no game files, keys, firmware or saves. Fan project, not affiliated with Nintendo.
