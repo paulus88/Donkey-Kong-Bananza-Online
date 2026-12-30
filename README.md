@@ -37,8 +37,6 @@ The Hide and Seek mode and its icons are based on [Super Mario Odyssey: Online](
 
 This repository contains no game files, keys, firmware or saves. Fan project, not affiliated with Nintendo.
 
-Copyright (c) 2026 paulus88. All rights reserved.
+## License
 
-- Free to download and use for personal, non-commercial gameplay.
-- Do not reupload or redistribute these files on other websites without permission.
-- The source code is currently closed source.
+Copyright (c) 2026 paulus88. All rights reserved. Free for personal, non-commercial gameplay, no reuploads. See [LICENSE.txt](LICENSE.txt).
